@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Ideogram 4 Print Pipeline: 9.3B DiT Layout Discipline and 1K-to-4K Vector Handoff</title>
+<meta name="description" content="Ideogram 4 pairs a 9.3B Diffusion Transformer with Turbo ($0.03/img) and 4K upscaling so graphic designers can lock poster typography at 1K before vector export."/>
+<style>
+  :root { --bg:#faf8f4; --ink:#191c22; --muted:#5b606b; --line:#dfd7ca; --accent:#b4431f; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif; line-height:1.68; }
+  .wrap { max-width:860px; margin:0 auto; padding:40px 22px 64px; }
+  h1 { font-size:2.1rem; line-height:1.18; margin:0 0 10px; letter-spacing:-0.02em; }
+  .meta { color:var(--muted); font-size:0.92rem; margin-bottom:22px; }
+  .cover { width:100%; border-radius:16px; display:block; margin-bottom:22px; box-shadow:0 16px 40px rgba(0,0,0,0.08); }
+  .tldr { font-size:1.12rem; line-height:1.55; background:#f2ece1; border-left:4px solid var(--accent); padding:16px 20px; border-radius:8px; margin-bottom:28px; }
+  h2 { font-size:1.45rem; margin:34px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.12rem; margin:20px 0 6px; }
+  p { margin:0 0 14px; }
+  ul { margin:6px 0 16px 22px; }
+  li { margin-bottom:7px; }
+  table { width:100%; border-collapse:collapse; margin:16px 0 22px; background:var(--card); font-size:0.95rem; }
+  th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top; }
+  th { background:#f4efe6; }
+  pre { background:#14171f; color:#e6ebf2; padding:16px; border-radius:10px; overflow-x:auto; font-size:0.86rem; line-height:1.45; margin:16px 0; }
+  blockquote { background:var(--card); border-left:4px solid #0f766e; padding:12px 16px; margin:16px 0; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.92rem; }
+  .evid { width:100%; border-radius:10px; border:1px solid var(--line); display:block; margin:16px 0 6px; }
+  .src { font-size:0.88rem; color:var(--muted); font-style:italic; margin-bottom:20px; }
+  a { color:var(--accent); font-weight:600; }
+  .bio { margin-top:34px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:0.92rem; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Ideogram 4 Print Pipeline: 9.3B DiT Layout Discipline and 1K-to-4K Vector Handoff</h1>
+  <div class="meta">Lukas Vogel · Applied Research Editor · 2026-12-09</div>
+  <img class="cover" src="cover.png" alt="Ideogram 4 Print Pipeline: 9.3B DiT Layout Discipline and 1K-to-4K Vector Handoff"/>
+  <div class="tldr"><strong>TLDR:</strong> Ideogram 4 pairs a 9.3B Diffusion Transformer with Turbo ($0.03/img) and 4K upscaling so graphic designers can lock poster typography at 1K before vector export.</div>
+  
+<h2>From $0.03 Turbo Drafts to 4K Print Plates: Fixing AI Typography Waste</h2>
+<p>Ideogram 4 uses a 9.3B Diffusion Transformer built specifically for dense typographic hierarchy — letting commercial designers validate headline kerning and poster grid balance in Turbo drafts (~$0.03/image) before committing credits to 4K print-ready masters.</p>
+<p>Most image models treat headlines as decorative texture, misspelling copy as soon as two font weights share one frame. Builders running poster, packaging, or editorial campaigns inside <a href="https://ideogram4.co/">Ideogram 4</a> split layout ideation from high-resolution finishing in two predictable steps.</p>
+
+<h2>Key Takeaways</h2>
+<ul>
+  <li><strong>9.3B DiT Architecture:</strong> Dedicated text-rendering conditioning preserves multi-line headlines, dates, and price callouts cleanly.</li>
+  <li><strong>1K-to-4K Credit Staging:</strong> Generate 4 layout candidates at 1K (~10 credits) and upscale only the winner to 4K rather than brute-forcing 4K seeds.</li>
+  <li><strong>Color Palette Anchoring:</strong> Supports explicit hex/swatch constraints so print runs match brand guidelines without post-color grading.</li>
+  <li><strong>Market Benchmark Context:</strong> Top text-to-image leaders on AA-Image-T2I v2.1 range from GPT Image 2.6 Sunburst (1265 Elo) to FLUX 3.1 Fast (1184 Elo, $15/1K).</li>
+  <li><strong>Unverified Standalone AA Row:</strong> Ideogram 4's current December 2026 AA-Image-T2I v2.1 rank is unverified — no public number yet on the default top-8 view.</li>
+</ul>
+
+<h2>Poster Production Pipeline</h2>
+<pre><code>[Exact Headline Copy + Brand Swatch + Layout Prompt]
+                         │
+                         ▼
+   ┌──────────────────────────────────────────┐
+   │ Step 1: 1K / Turbo Grid (4 Seeds)        │ ──&gt; Audit spelling &amp; margins
+   │ Step 2: 4K Upscale + Vector/Print Export │ ──&gt; Deliver 300-DPI press asset
+   └──────────────────────────────────────────┘</code></pre>
+
+<img class="evid" src="aa_t2i_1209.png" alt="Artificial Analysis Image T2I Leaderboard v2.1"/>
+<p class="src">Benchmark Context: <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image">Artificial Analysis Text-to-Image Leaderboard v2.1</a> (Captured December 9, 2026)</p>
+
+<img class="evid" src="ideogram4_home.png" alt="Ideogram 4 workspace"/>
+<p class="src">Studio Reference: <a href="https://ideogram4.co/">Ideogram 4 design workspace</a></p>
+
+<h2>Cost Discipline Table (1K Drafts vs. Direct 4K Brute-Force)</h2>
+<table>
+  <tr><th>Workflow Strategy</th><th>Images Generated</th><th>Estimated Credit Burn</th><th>Failure Risk</th></tr>
+  <tr><td><strong>Direct 4K Trial &amp; Error</strong></td><td>4 × 4K raw renders</td><td>High (4× top-tier burn)</td><td>Spelling errors waste full 4K cost</td></tr>
+  <tr><td><strong>1K Scout + 1× 4K Upscale</strong></td><td>4 × 1K + 1 × 4K upscale</td><td>~50–65% lower burn</td><td>Zero wasted 4K renders on typos</td></tr>
+</table>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Can Ideogram 4 replace Illustrator for final print vector files?</h3>
+<p>No. Ideogram 4 outputs raster plates up to 4K; teams still convert sharp flat logos or add micro-body copy (below 8pt) in vector software before offset printing.</p>
+<h3>Why test four 1K seeds before upscaling?</h3>
+<p>Typography placement shifts noticeably between seeds, so auditioning four 1K drafts guarantees clean margins before paying for 4K detail.</p>
+
+<div class="bio"><strong>Lukas Vogel · Applied Research Editor</strong> — Covers typographic diffusion models, print-ready AI design pipelines, and cost-per-deliverable studio benchmarks.</div>
+
+</main>
+</body>
+</html>
